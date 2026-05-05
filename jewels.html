@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singapore Jewel Store</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fafafa;
+        }
+
+        header {
+            background-color: #111;
+            color: #fff;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #333;
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            background-color: #f4c542;
+            color: #000;
+        }
+
+        .banner {
+            background: url('https://via.placeholder.com/1200x400') no-repeat center;
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .banner h1 {
+            font-size: 40px;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .product {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .product img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .product h3 {
+            margin: 10px 0;
+        }
+
+        .product button {
+            background-color: #f4c542;
+            border: none;
+            padding: 10px 15px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>💎 Singapore Jewel Store</h1>
+    <p>Luxury Jewelry for Every Occasion</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Rings</a>
+    <a href="#">Necklaces</a>
+    <a href="#">Bracelets</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="banner">
+    <h1>Elegant & Timeless Jewelry</h1>
+    <p>Shop premium collections in Singapore</p>
+</section>
+
+<section class="products">
+
+    <div class="product">
+        <img src="https://via.placeholder.com/300" alt="Ring">
+        <h3>Diamond Ring</h3>
+        <p>$299</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/300" alt="Necklace">
+        <h3>Gold Necklace</h3>
+        <p>$199</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/300" alt="Bracelet">
+        <h3>Silver Bracelet</h3>
+        <p>$149</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product">
+        <img src="https://via.placeholder.com/300" alt="Earrings">
+        <h3>Pearl Earrings</h3>
+        <p>$99</p>
+        <button>Add to Cart</button>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Singapore Jewel Store | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
